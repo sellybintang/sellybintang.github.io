@@ -1,0 +1,12 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Private material — stays on this machine, never pushed to the public repository.
+# (CV generator with the phone number, Academy application, drafts, local tool config.)
+academy-portfolio/
+cv/
+PROFILE.md
+NOTES.md
+/*.pdf
+.claude/

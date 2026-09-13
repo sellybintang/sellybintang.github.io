@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* Dark mode is driven by a class on <html> (set before first paint in index.html). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+/* Semantic colour tokens. Utilities (bg-bg, text-ink, border-line, …) read the
+   variables at runtime, so switching the class swaps the whole palette. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f6f6f2;
+  --surface: #ffffff;
+  --ink: #111418;
+  --ink-2: #3c4450;
+  --ink-3: #626a76;
+  --line: #e2e2dc;
+  --accent: #1f4fd6;
+  --accent-soft: #e7edfc;
+  --grid: rgb(17 20 24 / 0.06);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0c0e11;
+  --surface: #13161b;
+  --ink: #f1f3f6;
+  --ink-2: #b7bfca;
+  --ink-3: #7c8594;
+  --line: #242932;
+  --accent: #7ea3ff;
+  --accent-soft: #19223a;
+  --grid: rgb(255 255 255 / 0.045);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  @apply bg-bg font-sans text-ink-2 antialiased;
+}
+
+/* Blueprint grid behind the hero, fading out towards the edges. */
+.hero-grid {
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 75% 70% at 70% 0%, #000 30%, transparent 78%);
+}
+
+/* Reveal-on-scroll, driven by IntersectionObserver in useReveal(). */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible,
+.reveal-off .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal-off .reveal {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
