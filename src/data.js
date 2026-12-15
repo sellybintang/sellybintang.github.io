@@ -18,7 +18,7 @@ export const profile = {
   // Shows the "Open to new opportunities" badge in the hero.
   available: true,
   intro:
-    'I build and maintain web applications with C#, .NET, JavaScript, and SQL Server — currently for PT Sigma Cipta Utama (SCU), a Pertamina Group subsidiary, through One Code Solution.',
+    'I build and maintain web applications with C#, .NET, React, JavaScript, and SQL Server — currently for PT Sigma Cipta Utama (SCU), a Pertamina Group subsidiary, through One Code Solution.',
 }
 
 export const current = {
@@ -27,7 +27,7 @@ export const current = {
   client: 'PT Sigma Cipta Utama (SCU)',
   clientNote: 'ICT and data management subsidiary of the Pertamina Group',
   since: 'Dec 2023',
-  stack: ['C#', '.NET', 'SQL Server', 'JavaScript'],
+  stack: ['C#', '.NET', 'React', 'SQL Server', 'JavaScript'],
 }
 
 export const stats = [
@@ -101,12 +101,12 @@ export const experience = [
       'Develop and maintain internal web applications for SCU covering business operations, workflow automation, and data management.',
       'Design and implement RESTful APIs on an MVC architecture.',
       'Implement data access with Entity Framework, LINQ, and lambda expressions, and optimise SQL Server queries, API structures, and backend processing logic.',
-      'Build responsive web interfaces with JavaScript, jQuery, and Bootstrap.',
+      'Build responsive web interfaces with React, JavaScript, jQuery, and Bootstrap.',
       'Design and implement the architecture of application modules.',
       'Collaborate regularly with the system analyst team on the analysis of business and system requirements.',
       'Work in an Agile team using Azure DevOps for version control, task tracking, and CI/CD pipelines.',
     ],
-    stack: ['.NET Framework', 'C#', 'SQL Server', 'JavaScript', 'Azure DevOps'],
+    stack: ['.NET Framework', 'C#', 'React', 'SQL Server', 'JavaScript', 'Azure DevOps'],
   },
   {
     role: 'Backend Developer (Intern)',
@@ -139,7 +139,7 @@ export const skills = [
     title: 'Backend',
     items: ['.NET Framework', '.NET Core', 'RESTful API', 'MVC Architecture', 'Entity Framework', 'LINQ', 'Node.js', 'Express.js'],
   },
-  { title: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Bootstrap', 'Razor Views'] },
+  { title: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React', 'jQuery', 'Bootstrap', 'Razor Views'] },
   { title: 'Databases', items: ['SQL Server', 'PostgreSQL', 'MongoDB'] },
   { title: 'Tools & DevOps', items: ['Git', 'GitHub', 'GitLab', 'Azure DevOps', 'CI/CD Pipelines'] },
   { title: 'Methodology', items: ['Agile / Scrum'] },
