@@ -31,7 +31,7 @@ export const current = {
 }
 
 export const stats = [
-  { value: '2+ years', label: 'building .NET web applications' },
+  { value: '3+ years', label: 'building .NET web applications' },
   { value: 'Pertamina Group', label: 'client, through One Code Solution' },
   { value: 'B.Sc. Physics', label: 'Jember University · GPA 3.66' },
 ]
